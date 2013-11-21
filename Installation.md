@@ -16,7 +16,7 @@ sudo apt-get update
 
 sudo apt-get install cuda
 
-**3. Set up environments:**
+**3. Setup environment; add cuda to PATH and LD_LIBRARY_PATH. Add the two following lines to ~/.bashrc**
 
 export PATH=/usr/local/cuda-5.5/bin:$PATH 
 
