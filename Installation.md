@@ -4,7 +4,7 @@
 
 sudo apt-get install gcc openexr libopenexr-dev python-pip python-dev python-numpy python-mako opencl-headers nvidia-opencl-dev python-matplotlib
 
-sudo pip install numpy pyopengl pyopencl openexr PIL
+sudo pip install numpy pyopeng openexr PIL
 
 **2. Download and install CUDA:**
 
