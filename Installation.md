@@ -31,3 +31,14 @@ tar -vxzf pyopencl-2013.1.tar.gz
 cd pyopencl-2013.1 
 
 sudo python setup.py install
+
+**5. Create compy envs and run test:**
+
+export COMPY_HOME=../path_to/CL_Composer
+
+export PATH=$PATH:$COMPY_PATH
+
+export PYTHONPATH=$PYTHONPATH:$COMPY_PATH
+
+> python compy_cmd.py -p $COMPY_PATH/test/test_project.bsp -o /out/composite1 -r
+
