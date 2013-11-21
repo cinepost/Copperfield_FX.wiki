@@ -10,6 +10,8 @@ sudo pip install numpy pyopengl pyopencl openexr PIL
 
 wget http://developer.download.nvidia.com/compute/cuda/repos/ubuntu1204/x86_64/cuda-repo-ubuntu1204_5.5-0_amd64.deb
 
-sudo dpkg -i cuda-repo-ubuntu1204_5.5-0_amd64.deb 
+sudo dpkg -i cuda-repo-ubuntu1204_5.5-0_amd64.deb
+ 
 sudo apt-get update 
+
 sudo apt-get install cuda
