@@ -36,9 +36,9 @@ sudo python setup.py install
 
 export COMPY_HOME=../path_to/CL_Composer
 
-export PATH=$PATH:$COMPY_PATH
+export PATH=$PATH:$COMPY_HOME
 
-export PYTHONPATH=$PYTHONPATH:$COMPY_PATH
+export PYTHONPATH=$PYTHONPATH:$COMPY_HOME
 
-> python compy_cmd.py -p $COMPY_PATH/test/test_project.bsp -o /out/composite1 -r
+> python compy_cmd.py -p $COMPY_HOME/test/test_project.bsp -o /out/composite1 -r
 
