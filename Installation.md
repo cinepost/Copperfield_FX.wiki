@@ -21,7 +21,3 @@ sudo apt-get install cuda
 export PATH=/usr/local/cuda-5.5/bin:$PATH 
 
 export LD_LIBRARY_PATH=/usr/local/cuda-5.5/lib64:$LD_LIBRARY_PATH 
-
-**4. Now that CUDA is setup, Install opencl headers and PyOpenCL dependencies:**
-
-sudo apt-get install opencl-headers python-pip python-dev python-numpy python-mako 
