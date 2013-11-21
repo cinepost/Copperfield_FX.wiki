@@ -21,3 +21,13 @@ sudo apt-get install cuda
 export PATH=/usr/local/cuda-5.5/bin:$PATH 
 
 export LD_LIBRARY_PATH=/usr/local/cuda-5.5/lib64:$LD_LIBRARY_PATH 
+
+**4. Download pyopencl, then install it:**
+
+wget https://pypi.python.org/packages/source/p/pyopencl/pyopencl2013.1.tar.gz#md5=c506e4ec5bc56ad85bf005ec40d4783b 
+
+tar -vxzf pyopencl-2013.1.tar.gz 
+
+cd pyopencl-2013.1 
+
+sudo python setup.py install
