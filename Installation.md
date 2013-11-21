@@ -15,3 +15,8 @@ sudo dpkg -i cuda-repo-ubuntu1204_5.5-0_amd64.deb
 sudo apt-get update 
 
 sudo apt-get install cuda
+
+**Set up environments:**
+
+export PATH=/usr/local/cuda-5.5/bin:$PATH 
+export LD_LIBRARY_PATH=/usr/local/cuda-5.5/lib64:$LD_LIBRARY_PATH 
