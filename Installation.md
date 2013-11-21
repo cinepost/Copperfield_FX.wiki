@@ -6,6 +6,10 @@ sudo apt-get install gcc openexr libopenexr-dev python-pip python-dev python-num
 
 sudo pip install numpy pyopeng openexr PIL
 
+sudo apt-get build-dep python-imaging
+
+sudo apt-get install libjpeg62 libjpeg62-dev
+
 **2. Download and install CUDA:**
 
 wget http://developer.download.nvidia.com/compute/cuda/repos/ubuntu1204/x86_64/cuda-repo-ubuntu1204_5.5-0_amd64.deb
@@ -41,4 +45,3 @@ export PATH=$PATH:$COMPY_HOME
 export PYTHONPATH=$PYTHONPATH:$COMPY_HOME
 
 > python compy_cmd.py -p $COMPY_HOME/test/test_project.bsp -o /out/composite1 -r
-
