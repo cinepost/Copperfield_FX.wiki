@@ -1,1 +1,1 @@
-Welcome to the CL_Composer wiki!
+Welcome to the Copperfield_FX wiki!
